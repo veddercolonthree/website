@@ -49,7 +49,8 @@ body {
 }
 
 #games {
-    
+    background-image: url(backgrounds/field.jpg);
+    background-size: cover;
 }
 
 #links {
@@ -312,6 +313,30 @@ body {
     cursor: pointer;
 }
 
+#womanAndDialogue {
+    display: flex;
+    position: fixed; 
+    bottom: 0;
+    width: 95%;
+    justify-content: flex-end;
+}
+
+#woman {
+    height: 75vh;
+}
+
+#woman:hover {
+    cursor: pointer;
+}
+
+#dialogueBox {
+    width: 500px;
+    height: 300px;
+    background: white;
+    border: 2px solid black;
+    text-align: center;
+}
+
 @media screen and (max-width: 900px) {
     #aboutDialogBox,
     #musicDialogBox,
@@ -368,5 +393,19 @@ body {
 
     #songDisplay{
         width: 90vw;
+    }
+
+    #woman {
+        height: 50vh;
+        order: 2;
+        align-self: center;
+    }
+
+    #womanAndDialogue {
+        flex-direction: column;
+    }
+
+    #dialogueBox {
+        order: 1;
     }
 }
