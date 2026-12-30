@@ -6,7 +6,7 @@
         <meta name="viewport" content="width=device-width, initial-scale=1" />
     </head>
     <body id="games" style="display: flex; height: 100vh; padding: 20px;">
-        <div style="display: flex; flex-direction: column; width: 50%;">
+        <div id="gamesAndVideo">
             <div id="gamesList">
                 <img src="images/games/minecraft.png">
                 <img src="images/games/misery.jpg">
@@ -17,11 +17,12 @@
                 <img src="images/games/baionlenja.png">
                 <img src="images/games/hotlineMiami.png">
             </div>
-            <video preload="auto" style="width: 90%; margin: 0 auto; border: 5px black solid;" controls src="https://files.catbox.moe/7iq2ee.mp4"></video>
+            <video preload="auto" id="skate3Video" controls src="https://files.catbox.moe/7iq2ee.mp4"></video>
         </div>
+        <!-- so many ids, my god-->
         <div id="womanAndDialogue">
             <img id="woman" alt="woman" onclick="eek()">
-            <div style="display: flex; flex-direction: column;">
+            <div id="dialogueAndBack">
                 <div id="dialogueBox">
                     <p id="speech"></p>
                 </div>

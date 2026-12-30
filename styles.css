@@ -316,14 +316,14 @@ body {
 
 #womanAndDialogue {
     display: flex;
-    bottom: 0;
-    justify-content: flex-start;
+    padding-left: 20px;
     flex: 1;
     align-self: flex-end;
+    width: 50%;
 }
 
 #woman {
-    height: 75vh;
+    height: 40vw;
 }
 
 #woman:hover {
@@ -331,7 +331,7 @@ body {
 }
 
 #dialogueBox {
-    width: 450px;
+    width: 90%;
     height: 200px;
     background: white;
     border: 2px solid black;
@@ -340,6 +340,8 @@ body {
     display: flex;
     align-items: center;
     border-radius: 10px;
+    padding: 5px;
+    margin: 0 auto;
 }
 
 #speech {
@@ -354,10 +356,76 @@ body {
 }
 
 #gamesList > img {
-    width: 200px;
-    height: 200px;
+    width: 20%;
     padding: 5px;
     border-radius: 10%;
+}
+
+#gamesList {
+    text-align: center;
+}
+
+#gamesAndVideo {
+    display: flex; 
+    flex-direction: column; 
+    width: 50%;
+}
+
+#dialogueAndBack{
+    display: flex; 
+    flex-direction: column;
+    width: 75%;
+}
+
+#skate3Video {
+    width: 90%; 
+    margin: 0 auto; 
+    border: 5px black solid;
+}
+
+@media screen and (max-width: 1300px) {
+     #woman {
+        height: 50vh;
+        align-self: flex-end;
+    }
+
+    #womanAndDialogue {
+        width: 90vw;
+        margin: 0 auto;
+        height: 100%;
+    }
+
+    #dialogueBox {
+        align-self: center;
+    }
+
+    #gamesAndVideo {
+        flex-direction: row;
+        width: 100%;
+        align-items: center;
+    }
+
+    #games{
+        flex-direction: column;
+    }
+
+    #gamesList > img{
+        width: 15vw;
+    }
+
+    #gamesList{
+        width: 100%;
+    }
+
+    #dialogueAndBack{
+        justify-content: center;
+        width: 75%;
+    }
+
+    #skate3Video{
+        width: 40%;
+    }
+
 }
 
 @media screen and (max-width: 900px) {
@@ -418,17 +486,12 @@ body {
         width: 90vw;
     }
 
-    #woman {
-        height: 50vh;
-        order: 2;
-        align-self: center;
-    }
-
-    #womanAndDialogue {
+    #gamesAndVideo {
+        padding-top: 5vh;
         flex-direction: column;
     }
-
-    #dialogueBox {
-        order: 1;
+    #skate3Video{
+        width: 50%;
     }
 }
+
