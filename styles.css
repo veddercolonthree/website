@@ -51,6 +51,7 @@ body {
 #games {
     background-image: url(backgrounds/field.jpg);
     background-size: cover;
+    overflow: hidden;
 }
 
 #links {
@@ -315,10 +316,10 @@ body {
 
 #womanAndDialogue {
     display: flex;
-    position: fixed; 
     bottom: 0;
-    width: 95%;
-    justify-content: flex-end;
+    justify-content: flex-start;
+    flex: 1;
+    align-self: flex-end;
 }
 
 #woman {
@@ -330,11 +331,33 @@ body {
 }
 
 #dialogueBox {
-    width: 500px;
-    height: 300px;
+    width: 450px;
+    height: 200px;
     background: white;
     border: 2px solid black;
     text-align: center;
+    justify-content: center;
+    display: flex;
+    align-items: center;
+    border-radius: 10px;
+}
+
+#speech {
+    /* dumbass aligning issues that im too lazy to actually fix */
+    padding-right: 4px;
+}
+
+#scary {
+    z-index: 2;
+    position: absolute;
+    visibility: hidden;
+}
+
+#gamesList > img {
+    width: 200px;
+    height: 200px;
+    padding: 5px;
+    border-radius: 10%;
 }
 
 @media screen and (max-width: 900px) {

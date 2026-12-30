@@ -5,13 +5,33 @@
         <link rel="stylesheet" href="styles.css" />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
     </head>
-    <body id="games">
+    <body id="games" style="display: flex; height: 100vh; padding: 20px;">
+        <div style="display: flex; flex-direction: column; width: 50%;">
+            <div id="gamesList">
+                <img src="images/games/minecraft.png">
+                <img src="images/games/misery.jpg">
+                <img src="images/games/rustedMoss.jpg">
+                <img src="images/games/skate3.jpg">
+                <img src="images/games/tboi.jpg">
+                <img src="images/games/webfishing.jpg">
+                <img src="images/games/baionlenja.png">
+                <img src="images/games/hotlineMiami.png">
+            </div>
+            <video preload="auto" style="width: 90%; margin: 0 auto; border: 5px black solid;" controls src="https://files.catbox.moe/7iq2ee.mp4"></video>
+        </div>
         <div id="womanAndDialogue">
             <img id="woman" alt="woman" onclick="eek()">
-            <div id="dialogueBox">
-                <p>text</p>
+            <div style="display: flex; flex-direction: column;">
+                <div id="dialogueBox">
+                    <p id="speech"></p>
+                </div>
+                <div class="okButton">
+                    <a href="index.html"> <p>< back</p> </a>
+                </div>
             </div>
         </div>
+        
+        <img id="scary" src="images/scary.png">
     </body>
     <script src="womanInteract.js"></script>
 </html>
