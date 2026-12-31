@@ -3,7 +3,7 @@ var isPlaying = false;
 updateSong();
 
 function updateSong(){
-    fetch('./musicSwitcher/songs.json')
+    fetch('js/musicSwitcher/songs.json')
         .then(response => response.json())
         .then(songs => {
             
