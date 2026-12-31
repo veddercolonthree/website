@@ -56,7 +56,14 @@ body {
 }
 
 #links {
-    
+    overflow: hidden;
+    background-image: url(backgrounds/bridge.png);
+    background-size: cover;
+    height: 100vh; 
+    display: flex; 
+    justify-content: center; 
+    align-items: center; 
+    flex-direction: column;
 }
 
 .dialogBox {
@@ -384,6 +391,11 @@ body {
     border: 5px black solid;
 }
 
+.linkIcon {
+    width: 150px;
+    margin: 10px;
+}
+
 @media screen and (max-width: 1300px) {
      #woman {
         height: 50vh;
@@ -429,6 +441,11 @@ body {
 
     #about{
         overflow: auto;
+    }
+
+    #cups {
+        width: 90vw;
+        height: 90vw;
     }
 }
 
@@ -496,6 +513,11 @@ body {
     }
     #skate3Video{
         width: 50%;
+    }
+    
+    .linkIcon {
+        width: 100px;
+        
     }
 }
 
