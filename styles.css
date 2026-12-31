@@ -399,7 +399,36 @@ body {
 }
 
 @media screen and (max-width: 1300px) {
-     #woman {
+    .underwaterText {
+        width: 90vw;
+        background-size: 100% 200%;
+    }
+
+    .underwaterText p{
+        margin-left: 5px;
+        margin-right: 5px;
+    }
+
+    .split {
+        flex-direction: column;
+        width: 90vw;
+    }
+
+    .split > * iframe {
+        flex: 0;
+        height: 400px;
+    }
+
+    #aboutDialogBox {
+        position: static;
+        background-size: auto;
+    }
+
+    #atabook{
+        height: 500px;
+    }
+    
+    #woman {
         height: 50vh;
         align-self: flex-end;
     }
@@ -460,35 +489,6 @@ body {
         top: 0px;
         left: 0px;
         margin-top: 20px;
-    }
-
-    .underwaterText {
-        width: 90vw;
-        background-size: 100% 200%;
-    }
-
-    .underwaterText p{
-        margin-left: 5px;
-        margin-right: 5px;
-    }
-
-    .split {
-        flex-direction: column;
-        width: 90vw;
-    }
-
-    .split > * iframe {
-        flex: 0;
-        height: 400px;
-    }
-
-    #aboutDialogBox {
-        position: static;
-        background-size: auto;
-    }
-
-    #atabook{
-        height: 500px;
     }
 
     #albumCover{
