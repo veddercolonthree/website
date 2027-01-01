@@ -398,6 +398,24 @@ body {
     margin: 10px;
 }
 
+.linksBox {
+    border: 5px solid black; 
+    background-color: rgba(79, 146, 163, 0.9); 
+    margin: 20px;
+}
+
+#discordPFP {
+    width: 150px;
+    border-radius: 15px;
+}
+
+#status {
+    border-radius: 50%;
+    background-color: red;
+    height: 30px;
+    width: 30px;
+}
+
 @media screen and (max-width: 1300px) {
     .underwaterText {
         width: 90vw;
