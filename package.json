@@ -1,0 +1,22 @@
+{
+  "name": "website",
+  "version": "1.0.0",
+  "description": "hi, im vedder, this is my about site :D",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/veddercolonthree/website.git"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/veddercolonthree/website/issues"
+  },
+  "homepage": "https://github.com/veddercolonthree/website#readme",
+  "dependencies": {
+    "use-lanyard": "^2.0.0"
+  }
+}
